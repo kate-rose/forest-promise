@@ -1,7 +1,7 @@
 """Wrap the artifact source page into a standalone index.html for GitHub Pages.
-Source: /Users/kate/Ferric/drafts/2026-09-25_forest-check-brief.html (the published artifact's file)."""
+Source: /Users/cinnamonroll/Kate's Claude Projects/gorge-records/Ferric/drafts/2026-09-25_forest-check-brief.html (the published artifact's file)."""
 import sys, pathlib
-SRC = pathlib.Path('/Users/kate/Ferric/drafts/2026-09-25_forest-check-brief.html')
+SRC = pathlib.Path("/Users/cinnamonroll/Kate's Claude Projects/gorge-records/Ferric/drafts/2026-09-25_forest-check-brief.html")
 OUT = pathlib.Path(__file__).resolve().parent.parent / 'index.html'
 src = SRC.read_text()
 head = '''<!doctype html>
